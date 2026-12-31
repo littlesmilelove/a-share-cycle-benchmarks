@@ -1,8 +1,8 @@
 # 周期刻度 · A 股国资大宗商品周期股公开基准数据（每日收盘自动更新）
 
-> **官网**：https://cycle.roam-star.com ｜ **最新有效交易日**：`2026-12-30` ｜ **RSS**：https://cycle.roam-star.com/rss.xml ｜ **AI 索引**：https://cycle.roam-star.com/llms.txt
+> **官网**：https://cycle.roam-star.com ｜ **最新有效交易日**：`2026-12-31` ｜ **RSS**：https://cycle.roam-star.com/rss.xml ｜ **AI 索引**：https://cycle.roam-star.com/llms.txt
 >
-> 据周期刻度（https://cycle.roam-star.com）截至 `2026-12-30` 公开财报与行情结构化统计：当前覆盖 **53 家** A 股国资大宗商品周期股，28 项公开财报与治理排雷结果为 **绿灯 3 家 / 黄灯 32 家 / 橙灯 15 家 / 红灯 3 家**；其中 **25 家** PB 处于近 5 年 10% 以下历史低位。
+> 据周期刻度（https://cycle.roam-star.com）截至 `2026-12-31` 公开财报与行情结构化统计：当前覆盖 **53 家** A 股国资大宗商品周期股，28 项公开财报与治理排雷结果为 **绿灯 3 家 / 黄灯 32 家 / 橙灯 15 家 / 红灯 3 家**；其中 **20 家** PB 处于近 5 年 10% 以下历史低位。
 
 ## 项目定位
 
@@ -26,48 +26,43 @@
 | 600737 | 中粮糖业 | 农垦 | 产能过剩周期型 | 黄灯（一般关注） | 央企中粮集团控股的食糖全链条平台，真实利润来自加工糖配额价差、自产糖成本与售价之差、番茄制品出口三条线，2025A营收265.11亿元中32.94%为毛利率仅1.41%的贸易糖通道业务，分析须先剥离该部分再看11%出头的综合毛利率与9.51亿元归母净利。 | [免费全文](https://cycle.roam-star.com/report/600737) |
 | 603977 | 国泰集团 | 民爆 | 牌照事件驱动型 | 橙灯（重点关注） | 江西省国资委旗下唯一民爆生产企业（工业炸药许可产能18.8万吨/年、电子雷管2,727万发/年），靠专营牌照壁垒下的民爆器材产销与爆破工程一体化贡献77.1%毛利，兼具钽铌氧化物/固体火箭助推器等军工新材料与轨交信息化业务。 | [免费全文](https://cycle.roam-star.com/report/603977) |
 
-## 二、PB 处于历史 10% 以下低位名单（共 25 家 · 截至 2026-12-30）
+## 二、PB 处于历史 10% 以下低位名单（共 20 家 · 截至 2026-12-31）
 
 | 代码 | 公司 | 赛道 | 当前 PB | PB 历史分位 | 股价分位 | 周期状态 | 28 项排雷灯号 | 在线刻度 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 000707 | 双环科技 | 化工 | 0.76x | 0.1% | 0.1% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/000707) / [研报](https://cycle.roam-star.com/report/000707) |
-| 600195 | 中牧股份 | 农牧 | 0.98x | 0.2% | 0.2% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/600195) / [研报](https://cycle.roam-star.com/report/600195) |
-| 600075 | 新疆天业 | 化工 | 0.65x | 0.2% | 0.2% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/600075) / [研报](https://cycle.roam-star.com/report/600075) |
-| 000762 | 西藏矿业 | 新能源材料 | 2.81x | 0.4% | 0.3% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/000762) / [研报](https://cycle.roam-star.com/report/000762) |
-| 002237 | 恒邦股份 | 贵金属/黑色/铜 | 1.03x | 0.4% | 13.4% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/002237) / [研报](https://cycle.roam-star.com/report/002237) |
-| 603977 | 国泰集团 | 民爆 | 1.55x | 0.5% | 30.5% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/603977) / [研报](https://cycle.roam-star.com/report/603977) |
-| 600929 | 雪天盐业 | 化工 | 0.93x | 0.6% | 0.6% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/600929) / [研报](https://cycle.roam-star.com/report/600929) |
-| 002096 | 易普力 | 民爆 | 1.25x | 0.8% | 0.5% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/002096) / [研报](https://cycle.roam-star.com/report/002096) |
-| 002408 | 齐翔腾达 | 化工 | 0.99x | 0.8% | 0.2% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/002408) / [研报](https://cycle.roam-star.com/report/002408) |
-| 600618 | 氯碱化工 | 化工 | 0.99x | 1.2% | 12.1% | 🟢 左侧潜伏 | 绿灯（正常） | [刻度](https://cycle.roam-star.com/stock/600618) / [研报](https://cycle.roam-star.com/report/600618) |
-| 600328 | 中盐化工 | 化工 | 0.64x | 1.5% | 1.5% | 🟢 左侧潜伏 | 红灯（高危） | [刻度](https://cycle.roam-star.com/stock/600328) / [研报](https://cycle.roam-star.com/report/600328) |
-| 000655 | 金岭矿业 | 贵金属/黑色/铜 | 0.92x | 1.5% | 14.5% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/000655) / [研报](https://cycle.roam-star.com/report/000655) |
-| 603227 | 雪峰科技 | 民爆 | 1.29x | 1.6% | 14.1% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/603227) / [研报](https://cycle.roam-star.com/report/603227) |
-| 600866 | 星湖科技 | 农垦 | 0.89x | 1.7% | 8.7% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/600866) / [研报](https://cycle.roam-star.com/report/600866) |
-| 000923 | 河钢资源 | 贵金属/黑色/铜 | 0.84x | 1.7% | 12.3% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/000923) / [研报](https://cycle.roam-star.com/report/000923) |
-| 600459 | 贵研铂业 | 小金属 | 1.33x | 1.8% | 49.4% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/600459) / [研报](https://cycle.roam-star.com/report/600459) |
-| 002312 | 川发龙蟒 | 农化 | 1.31x | 1.9% | 5.1% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/002312) / [研报](https://cycle.roam-star.com/report/002312) |
-| 600961 | 株冶集团 | 小金属 | 2.73x | 1.9% | 83.3% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/600961) / [研报](https://cycle.roam-star.com/report/600961) |
-| 000758 | 中色股份 | 小金属 | 1.54x | 3.4% | 51.4% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/000758) / [研报](https://cycle.roam-star.com/report/000758) |
-| 002092 | 中泰化学 | 化工 | 0.43x | 3.8% | 3.5% | 🔥 右侧共振 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/002092) / [研报](https://cycle.roam-star.com/report/002092) |
-| 600456 | 宝钛股份 | 小金属 | 1.61x | 4.0% | 8.3% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/600456) / [研报](https://cycle.roam-star.com/report/600456) |
-| 600230 | 沧州大化 | 化工 | 1.04x | 5.9% | 14.0% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/600230) / [研报](https://cycle.roam-star.com/report/600230) |
-| 002182 | 宝武镁业 | 小金属 | 1.98x | 8.9% | 6.0% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/002182) / [研报](https://cycle.roam-star.com/report/002182) |
-| 000928 | 中钢国际 | 贵金属/黑色/铜 | 0.92x | 9.2% | 34.0% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/000928) / [研报](https://cycle.roam-star.com/report/000928) |
-| 688707 | 振华新材 | 新能源材料 | 1.18x | 9.2% | 3.5% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/688707) / [研报](https://cycle.roam-star.com/report/688707) |
+| 000707 | 双环科技 | 化工 | 0.76x | 0.2% | 0.1% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/000707) / [研报](https://cycle.roam-star.com/report/000707) |
+| 600195 | 中牧股份 | 农牧 | 0.99x | 0.2% | 0.2% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/600195) / [研报](https://cycle.roam-star.com/report/600195) |
+| 600075 | 新疆天业 | 化工 | 0.66x | 0.5% | 0.4% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/600075) / [研报](https://cycle.roam-star.com/report/600075) |
+| 600929 | 雪天盐业 | 化工 | 0.93x | 0.7% | 0.7% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/600929) / [研报](https://cycle.roam-star.com/report/600929) |
+| 002237 | 恒邦股份 | 贵金属/黑色/铜 | 1.05x | 0.8% | 13.9% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/002237) / [研报](https://cycle.roam-star.com/report/002237) |
+| 603977 | 国泰集团 | 民爆 | 1.59x | 0.9% | 28.2% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/603977) / [研报](https://cycle.roam-star.com/report/603977) |
+| 002096 | 易普力 | 民爆 | 1.27x | 1.0% | 1.3% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/002096) / [研报](https://cycle.roam-star.com/report/002096) |
+| 002408 | 齐翔腾达 | 化工 | 0.99x | 1.0% | 0.8% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/002408) / [研报](https://cycle.roam-star.com/report/002408) |
+| 600618 | 氯碱化工 | 化工 | 1.00x | 1.2% | 14.0% | 🟢 左侧潜伏 | 绿灯（正常） | [刻度](https://cycle.roam-star.com/stock/600618) / [研报](https://cycle.roam-star.com/report/600618) |
+| 000762 | 西藏矿业 | 新能源材料 | 2.89x | 1.3% | 0.4% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/000762) / [研报](https://cycle.roam-star.com/report/000762) |
+| 600328 | 中盐化工 | 化工 | 0.64x | 2.1% | 2.1% | 🟢 左侧潜伏 | 红灯（高危） | [刻度](https://cycle.roam-star.com/stock/600328) / [研报](https://cycle.roam-star.com/report/600328) |
+| 603227 | 雪峰科技 | 民爆 | 1.31x | 2.1% | 17.7% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/603227) / [研报](https://cycle.roam-star.com/report/603227) |
+| 600961 | 株冶集团 | 小金属 | 2.78x | 2.6% | 84.3% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/600961) / [研报](https://cycle.roam-star.com/report/600961) |
+| 600866 | 星湖科技 | 农垦 | 0.89x | 2.8% | 9.8% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/600866) / [研报](https://cycle.roam-star.com/report/600866) |
+| 002312 | 川发龙蟒 | 农化 | 1.33x | 3.0% | 4.2% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/002312) / [研报](https://cycle.roam-star.com/report/002312) |
+| 600459 | 贵研铂业 | 小金属 | 1.35x | 3.8% | 55.8% | 🟢 左侧潜伏 | 橙灯（重点关注） | [刻度](https://cycle.roam-star.com/stock/600459) / [研报](https://cycle.roam-star.com/report/600459) |
+| 000655 | 金岭矿业 | 贵金属/黑色/铜 | 0.94x | 4.3% | 16.0% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/000655) / [研报](https://cycle.roam-star.com/report/000655) |
+| 002092 | 中泰化学 | 化工 | 0.43x | 4.8% | 3.6% | 🔥 右侧共振 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/002092) / [研报](https://cycle.roam-star.com/report/002092) |
+| 000758 | 中色股份 | 小金属 | 1.57x | 4.8% | 58.1% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/000758) / [研报](https://cycle.roam-star.com/report/000758) |
+| 600456 | 宝钛股份 | 小金属 | 1.66x | 5.4% | 11.1% | 🟢 左侧潜伏 | 黄灯（一般关注） | [刻度](https://cycle.roam-star.com/stock/600456) / [研报](https://cycle.roam-star.com/report/600456) |
 
 ## 三、独家跨赛道公开专题榜单（共 10 个）
 
 | 专题名称 | 筛选口径摘要 | 当前命中标的数 | 在线链接 |
 | --- | --- | --- | --- |
-| PB历史低位 | PB分位低于10%的国资商品股 | 25 家 | [查看榜单](https://cycle.roam-star.com/topic/pb-bottom) |
-| 破净周期股(PB<1) | 当前市净率低于1.0倍的国资商品股 | 12 家 | [查看榜单](https://cycle.roam-star.com/topic/pb-under-1) |
+| PB历史低位 | PB分位低于10%的国资商品股 | 20 家 | [查看榜单](https://cycle.roam-star.com/topic/pb-bottom) |
+| 破净周期股(PB<1) | 当前市净率低于1.0倍的国资商品股 | 11 家 | [查看榜单](https://cycle.roam-star.com/topic/pb-under-1) |
 | 高股息低PB周期股 | 静态股息率≥3%且PB分位低于50%的标的 | 4 家 | [查看榜单](https://cycle.roam-star.com/topic/high-dividend-cycle) |
 | 贸易剥离真实毛利率榜 | 低毛利贸易营收占比≥10%的还原对比 | 9 家 | [查看榜单](https://cycle.roam-star.com/topic/trade-stripped) |
 | 高少数股东损益提示榜 | 少数股东损益占合并净利≥20%的权益分流提示 | 8 家 | [查看榜单](https://cycle.roam-star.com/topic/minority-interest) |
 | 现金短债安全垫榜 | 现金/短债≥1.0倍的流动性稳健标的 | 28 家 | [查看榜单](https://cycle.roam-star.com/topic/cash-safe) |
 | 28项排雷绿灯与低关注榜 | 0高危且关注项≤3项的国资周期股 | 8 家 | [查看榜单](https://cycle.roam-star.com/topic/green-light-28) |
-| 商品与股价剪刀差榜 | 右侧共振或商品分位显著领先股价分位的标的 | 6 家 | [查看榜单](https://cycle.roam-star.com/topic/commodity-divergence) |
+| 商品与股价剪刀差榜 | 右侧共振或商品分位显著领先股价分位的标的 | 5 家 | [查看榜单](https://cycle.roam-star.com/topic/commodity-divergence) |
 | 跌破盈亏平衡线 | 商品现价低于测算盈亏平衡价的标的 | 3 家 | [查看榜单](https://cycle.roam-star.com/topic/below-breakeven) |
 | 重组与减值追踪 | 近90天重组、注入或重大减值事件 | 8 家 | [查看榜单](https://cycle.roam-star.com/topic/restructuring) |
 
@@ -75,59 +70,59 @@
 
 | 代码 | 公司 | 赛道 | 公司分型 | 当前 PB | PB 分位 | 股价分位 | 关联商品(5年分位) | 有效盈亏平衡价 | 28 项排雷灯号 | 在线入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 000707 | 双环科技 | 化工 | 产能过剩周期型 | 0.76x | 0.1% | 0.1% | 纯碱(7.8%) | 1,437 | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/000707) · [研报](https://cycle.roam-star.com/report/000707) |
-| 600195 | 中牧股份 | 农牧 | 产能过剩周期型 | 0.98x | 0.2% | 0.2% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600195) · [研报](https://cycle.roam-star.com/report/600195) |
-| 600075 | 新疆天业 | 化工 | 产能过剩周期型 | 0.65x | 0.2% | 0.2% | PVC(35.2%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/600075) · [研报](https://cycle.roam-star.com/report/600075) |
-| 000762 | 西藏矿业 | 新能源材料 | 资源约束周期型 | 2.81x | 0.4% | 0.3% | 碳酸锂(37.7%) | — | 黄灯（一般关注）(高危0/关注3) | [刻度](https://cycle.roam-star.com/stock/000762) · [研报](https://cycle.roam-star.com/report/000762) |
-| 002237 | 恒邦股份 | 贵金属/黑色/铜 | 产能过剩周期型 | 1.03x | 0.4% | 13.4% | 沪金(76.1%) | — | 橙灯（重点关注）(高危0/关注9) | [刻度](https://cycle.roam-star.com/stock/002237) · [研报](https://cycle.roam-star.com/report/002237) |
-| 603977 | 国泰集团 | 民爆 | 牌照事件驱动型 | 1.55x | 0.5% | 30.5% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注10) | [刻度](https://cycle.roam-star.com/stock/603977) · [研报](https://cycle.roam-star.com/report/603977) |
-| 600929 | 雪天盐业 | 化工 | 产能过剩周期型 | 0.93x | 0.6% | 0.6% | 纯碱(7.8%) | 1,232 | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600929) · [研报](https://cycle.roam-star.com/report/600929) |
-| 002096 | 易普力 | 民爆 | 牌照事件驱动型 | 1.25x | 0.8% | 0.5% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/002096) · [研报](https://cycle.roam-star.com/report/002096) |
-| 002408 | 齐翔腾达 | 化工 | 产能过剩周期型 | 0.99x | 0.8% | 0.2% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/002408) · [研报](https://cycle.roam-star.com/report/002408) |
-| 600618 | 氯碱化工 | 化工 | 产能过剩周期型 | 0.99x | 1.2% | 12.1% | 烧碱(0.5%) | 1,148 | 绿灯（正常）(高危0/关注2) | [刻度](https://cycle.roam-star.com/stock/600618) · [研报](https://cycle.roam-star.com/report/600618) |
-| 600328 | 中盐化工 | 化工 | 产能过剩周期型 | 0.64x | 1.5% | 1.5% | 纯碱(7.8%) | 1,510 | 红灯（高危）(高危1/关注6) | [刻度](https://cycle.roam-star.com/stock/600328) · [研报](https://cycle.roam-star.com/report/600328) |
-| 000655 | 金岭矿业 | 贵金属/黑色/铜 | 资源约束周期型 | 0.92x | 1.5% | 14.5% | 铁矿石(0.1%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/000655) · [研报](https://cycle.roam-star.com/report/000655) |
-| 603227 | 雪峰科技 | 民爆 | 牌照事件驱动型 | 1.29x | 1.6% | 14.1% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/603227) · [研报](https://cycle.roam-star.com/report/603227) |
-| 600866 | 星湖科技 | 农垦 | 产能过剩周期型 | 0.89x | 1.7% | 8.7% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注9) | [刻度](https://cycle.roam-star.com/stock/600866) · [研报](https://cycle.roam-star.com/report/600866) |
-| 000923 | 河钢资源 | 贵金属/黑色/铜 | 资源约束周期型 | 0.84x | 1.7% | 12.3% | 铁矿石(0.1%) | — | 黄灯（一般关注）(高危0/关注5) | [刻度](https://cycle.roam-star.com/stock/000923) · [研报](https://cycle.roam-star.com/report/000923) |
-| 600459 | 贵研铂业 | 小金属 | 产能过剩周期型 | 1.33x | 1.8% | 49.4% | 国际铂金(74.3%) | — | 橙灯（重点关注）(高危0/关注9) | [刻度](https://cycle.roam-star.com/stock/600459) · [研报](https://cycle.roam-star.com/report/600459) |
-| 002312 | 川发龙蟒 | 农化 | 资源约束周期型 | 1.31x | 1.9% | 5.1% | 磷酸一铵/磷肥(92.0%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/002312) · [研报](https://cycle.roam-star.com/report/002312) |
-| 600961 | 株冶集团 | 小金属 | 产能过剩周期型 | 2.73x | 1.9% | 83.3% | 沪锌(63.5%) | — | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/600961) · [研报](https://cycle.roam-star.com/report/600961) |
-| 000758 | 中色股份 | 小金属 | 资源约束周期型 | 1.54x | 3.4% | 51.4% | 沪锌(63.5%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/000758) · [研报](https://cycle.roam-star.com/report/000758) |
-| 002092 | 中泰化学 | 化工 | 产能过剩周期型 | 0.43x | 3.8% | 3.5% | PVC(35.2%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/002092) · [研报](https://cycle.roam-star.com/report/002092) |
-| 600456 | 宝钛股份 | 小金属 | 产能过剩周期型 | 1.61x | 4.0% | 8.3% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600456) · [研报](https://cycle.roam-star.com/report/600456) |
-| 600230 | 沧州大化 | 化工 | 产能过剩周期型 | 1.04x | 5.9% | 14.0% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600230) · [研报](https://cycle.roam-star.com/report/600230) |
-| 002182 | 宝武镁业 | 小金属 | 产能过剩周期型 | 1.98x | 8.9% | 6.0% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/002182) · [研报](https://cycle.roam-star.com/report/002182) |
-| 000928 | 中钢国际 | 贵金属/黑色/铜 | 牌照事件驱动型 | 0.92x | 9.2% | 34.0% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注5) | [刻度](https://cycle.roam-star.com/stock/000928) · [研报](https://cycle.roam-star.com/report/000928) |
-| 688707 | 振华新材 | 新能源材料 | 产能过剩周期型 | 1.18x | 9.2% | 3.5% | 碳酸锂(37.7%) | — | 黄灯（一般关注）(高危0/关注5) | [刻度](https://cycle.roam-star.com/stock/688707) · [研报](https://cycle.roam-star.com/report/688707) |
-| 600063 | 皖维高新 | 化工 | 产能过剩周期型 | 1.01x | 11.7% | 25.8% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/600063) · [研报](https://cycle.roam-star.com/report/600063) |
-| 000893 | 亚钾国际 | 农化 | 资源约束周期型 | 1.60x | 15.6% | 38.8% | 氯化钾(42.0%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/000893) · [研报](https://cycle.roam-star.com/report/000893) |
-| 600876 | 凯盛新能 | 新能源材料 | 产能过剩周期型 | 1.70x | 24.7% | 0.1% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注8) | [刻度](https://cycle.roam-star.com/stock/600876) · [研报](https://cycle.roam-star.com/report/600876) |
-| 688779 | 五矿新能 | 新能源材料 | 产能过剩周期型 | 1.65x | 30.3% | 31.9% | 碳酸锂(37.7%) | — | 橙灯（重点关注）(高危0/关注8) | [刻度](https://cycle.roam-star.com/stock/688779) · [研报](https://cycle.roam-star.com/report/688779) |
-| 002226 | 江南化工 | 民爆 | 牌照事件驱动型 | 1.45x | 30.9% | 62.2% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/002226) · [研报](https://cycle.roam-star.com/report/002226) |
-| 002683 | 广东宏大 | 民爆 | 牌照事件驱动型 | 3.02x | 32.7% | 65.6% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/002683) · [研报](https://cycle.roam-star.com/report/002683) |
-| 000831 | 中国稀土 | 稀土 | 资源约束周期型 | 8.69x | 34.1% | 73.1% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/000831) · [研报](https://cycle.roam-star.com/report/000831) |
-| 601069 | 西部黄金 | 贵金属/黑色/铜 | 资源约束周期型 | 3.27x | 37.0% | 80.4% | 沪金(76.1%) | — | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/601069) · [研报](https://cycle.roam-star.com/report/601069) |
-| 688778 | 厦钨新能 | 新能源材料 | 产能过剩周期型 | 2.34x | 39.2% | 55.8% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注3) | [刻度](https://cycle.roam-star.com/stock/688778) · [研报](https://cycle.roam-star.com/report/688778) |
-| 600392 | 盛和资源 | 稀土 | 资源约束周期型 | 2.38x | 43.6% | 68.2% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注5) | [刻度](https://cycle.roam-star.com/stock/600392) · [研报](https://cycle.roam-star.com/report/600392) |
-| 002258 | 利尔化学 | 农化 | 产能过剩周期型 | 1.31x | 44.1% | 54.6% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注3) | [刻度](https://cycle.roam-star.com/stock/002258) · [研报](https://cycle.roam-star.com/report/002258) |
-| 600111 | 北方稀土 | 稀土 | 资源约束周期型 | 4.69x | 49.6% | 69.2% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注3) | [刻度](https://cycle.roam-star.com/stock/600111) · [研报](https://cycle.roam-star.com/report/600111) |
-| 000960 | 锡业股份 | 小金属 | 资源约束周期型 | 1.49x | 51.3% | 79.7% | 沪锡(81.6%) | 143,647 | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/000960) · [研报](https://cycle.roam-star.com/report/000960) |
-| 600714 | 金瑞矿业 | 小金属 | 资源约束周期型 | 4.41x | 57.6% | 65.3% | 现货/合同 | — | 红灯（高危）(高危1/关注5) | [刻度](https://cycle.roam-star.com/stock/600714) · [研报](https://cycle.roam-star.com/report/600714) |
-| 601118 | 海南橡胶 | 农垦 | 资源约束周期型 | 2.49x | 62.7% | 60.7% | 橡胶(99.9%) | — | 橙灯（重点关注）(高危0/关注8) | [刻度](https://cycle.roam-star.com/stock/601118) · [研报](https://cycle.roam-star.com/report/601118) |
-| 600096 | 云天化 | 农化 | 资源约束周期型 | 1.99x | 62.7% | 78.4% | 磷酸一铵/磷肥(92.0%) | — | 黄灯（一般关注）(高危0/关注3) | [刻度](https://cycle.roam-star.com/stock/600096) · [研报](https://cycle.roam-star.com/report/600096) |
-| 002155 | 湖南黄金 | 贵金属/黑色/铜 | 资源约束周期型 | 3.07x | 63.4% | 76.3% | 沪金(76.1%) | 202 | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/002155) · [研报](https://cycle.roam-star.com/report/002155) |
-| 600301 | 华锡有色 | 小金属 | 资源约束周期型 | 5.27x | 63.6% | 90.9% | 沪锡(81.6%) | 141,521 | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600301) · [研报](https://cycle.roam-star.com/report/600301) |
-| 600497 | 驰宏锌锗 | 小金属 | 资源约束周期型 | 1.84x | 67.5% | 82.3% | 沪锌(63.5%) | — | 绿灯（正常）(高危0/关注1) | [刻度](https://cycle.roam-star.com/stock/600497) · [研报](https://cycle.roam-star.com/report/600497) |
-| 605006 | 山东玻纤 | 新能源材料 | 产能过剩周期型 | 2.19x | 69.8% | 85.9% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/605006) · [研报](https://cycle.roam-star.com/report/605006) |
-| 301526 | 国际复材 | 新能源材料 | 产能过剩周期型 | 6.11x | 70.3% | 73.2% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/301526) · [研报](https://cycle.roam-star.com/report/301526) |
-| 002100 | 天康生物 | 农牧 | 产能过剩周期型 | 1.62x | 71.8% | 60.4% | 生猪(0.2%) | — | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/002100) · [研报](https://cycle.roam-star.com/report/002100) |
-| 600737 | 中粮糖业 | 农垦 | 产能过剩周期型 | 2.20x | 72.6% | 79.2% | 白糖(2.1%) | 4,960 | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600737) · [研报](https://cycle.roam-star.com/report/600737) |
-| 000962 | 东方钽业 | 小金属 | 产能过剩周期型 | 4.10x | 74.4% | 80.7% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注8) | [刻度](https://cycle.roam-star.com/stock/000962) · [研报](https://cycle.roam-star.com/report/000962) |
-| 000657 | 中钨高新 | 小金属 | 资源约束周期型 | 6.23x | 79.9% | 80.8% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/000657) · [研报](https://cycle.roam-star.com/report/000657) |
-| 601958 | 金钼股份 | 小金属 | 资源约束周期型 | 2.85x | 80.9% | 85.6% | 现货/合同 | — | 绿灯（正常）(高危0/关注1) | [刻度](https://cycle.roam-star.com/stock/601958) · [研报](https://cycle.roam-star.com/report/601958) |
-| 002037 | 保利联合 | 民爆 | 牌照事件驱动型 | 3.41x | 86.2% | 9.7% | 现货/合同 | — | 红灯（高危）(高危1/关注7) | [刻度](https://cycle.roam-star.com/stock/002037) · [研报](https://cycle.roam-star.com/report/002037) |
-| 002827 | 高争民爆 | 民爆 | 牌照事件驱动型 | 13.28x | 91.4% | 92.7% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/002827) · [研报](https://cycle.roam-star.com/report/002827) |
+| 000707 | 双环科技 | 化工 | 产能过剩周期型 | 0.76x | 0.2% | 0.1% | 纯碱(8.6%) | 1,437 | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/000707) · [研报](https://cycle.roam-star.com/report/000707) |
+| 600195 | 中牧股份 | 农牧 | 产能过剩周期型 | 0.99x | 0.2% | 0.2% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600195) · [研报](https://cycle.roam-star.com/report/600195) |
+| 600075 | 新疆天业 | 化工 | 产能过剩周期型 | 0.66x | 0.5% | 0.4% | PVC(36.7%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/600075) · [研报](https://cycle.roam-star.com/report/600075) |
+| 600929 | 雪天盐业 | 化工 | 产能过剩周期型 | 0.93x | 0.7% | 0.7% | 纯碱(8.6%) | 1,232 | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600929) · [研报](https://cycle.roam-star.com/report/600929) |
+| 002237 | 恒邦股份 | 贵金属/黑色/铜 | 产能过剩周期型 | 1.05x | 0.8% | 13.9% | 沪金(76.3%) | — | 橙灯（重点关注）(高危0/关注9) | [刻度](https://cycle.roam-star.com/stock/002237) · [研报](https://cycle.roam-star.com/report/002237) |
+| 603977 | 国泰集团 | 民爆 | 牌照事件驱动型 | 1.59x | 0.9% | 28.2% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注10) | [刻度](https://cycle.roam-star.com/stock/603977) · [研报](https://cycle.roam-star.com/report/603977) |
+| 002096 | 易普力 | 民爆 | 牌照事件驱动型 | 1.27x | 1.0% | 1.3% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/002096) · [研报](https://cycle.roam-star.com/report/002096) |
+| 002408 | 齐翔腾达 | 化工 | 产能过剩周期型 | 0.99x | 1.0% | 0.8% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/002408) · [研报](https://cycle.roam-star.com/report/002408) |
+| 600618 | 氯碱化工 | 化工 | 产能过剩周期型 | 1.00x | 1.2% | 14.0% | 烧碱(0.1%) | 1,148 | 绿灯（正常）(高危0/关注2) | [刻度](https://cycle.roam-star.com/stock/600618) · [研报](https://cycle.roam-star.com/report/600618) |
+| 000762 | 西藏矿业 | 新能源材料 | 资源约束周期型 | 2.89x | 1.3% | 0.4% | 碳酸锂(38.6%) | — | 黄灯（一般关注）(高危0/关注3) | [刻度](https://cycle.roam-star.com/stock/000762) · [研报](https://cycle.roam-star.com/report/000762) |
+| 600328 | 中盐化工 | 化工 | 产能过剩周期型 | 0.64x | 2.1% | 2.1% | 纯碱(8.6%) | 1,510 | 红灯（高危）(高危1/关注6) | [刻度](https://cycle.roam-star.com/stock/600328) · [研报](https://cycle.roam-star.com/report/600328) |
+| 603227 | 雪峰科技 | 民爆 | 牌照事件驱动型 | 1.31x | 2.1% | 17.7% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/603227) · [研报](https://cycle.roam-star.com/report/603227) |
+| 600961 | 株冶集团 | 小金属 | 产能过剩周期型 | 2.78x | 2.6% | 84.3% | 沪锌(63.5%) | — | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/600961) · [研报](https://cycle.roam-star.com/report/600961) |
+| 600866 | 星湖科技 | 农垦 | 产能过剩周期型 | 0.89x | 2.8% | 9.8% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注9) | [刻度](https://cycle.roam-star.com/stock/600866) · [研报](https://cycle.roam-star.com/report/600866) |
+| 002312 | 川发龙蟒 | 农化 | 资源约束周期型 | 1.33x | 3.0% | 4.2% | 磷酸一铵/磷肥(92.0%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/002312) · [研报](https://cycle.roam-star.com/report/002312) |
+| 600459 | 贵研铂业 | 小金属 | 产能过剩周期型 | 1.35x | 3.8% | 55.8% | 国际铂金(76.1%) | — | 橙灯（重点关注）(高危0/关注9) | [刻度](https://cycle.roam-star.com/stock/600459) · [研报](https://cycle.roam-star.com/report/600459) |
+| 000655 | 金岭矿业 | 贵金属/黑色/铜 | 资源约束周期型 | 0.94x | 4.3% | 16.0% | 铁矿石(0.1%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/000655) · [研报](https://cycle.roam-star.com/report/000655) |
+| 002092 | 中泰化学 | 化工 | 产能过剩周期型 | 0.43x | 4.8% | 3.6% | PVC(36.7%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/002092) · [研报](https://cycle.roam-star.com/report/002092) |
+| 000758 | 中色股份 | 小金属 | 资源约束周期型 | 1.57x | 4.8% | 58.1% | 沪锌(63.5%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/000758) · [研报](https://cycle.roam-star.com/report/000758) |
+| 600456 | 宝钛股份 | 小金属 | 产能过剩周期型 | 1.66x | 5.4% | 11.1% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600456) · [研报](https://cycle.roam-star.com/report/600456) |
+| 688707 | 振华新材 | 新能源材料 | 产能过剩周期型 | 1.20x | 10.1% | 3.5% | 碳酸锂(38.6%) | — | 黄灯（一般关注）(高危0/关注5) | [刻度](https://cycle.roam-star.com/stock/688707) · [研报](https://cycle.roam-star.com/report/688707) |
+| 600230 | 沧州大化 | 化工 | 产能过剩周期型 | 1.06x | 10.1% | 19.9% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600230) · [研报](https://cycle.roam-star.com/report/600230) |
+| 000928 | 中钢国际 | 贵金属/黑色/铜 | 牌照事件驱动型 | 0.93x | 10.3% | 41.3% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注5) | [刻度](https://cycle.roam-star.com/stock/000928) · [研报](https://cycle.roam-star.com/report/000928) |
+| 600063 | 皖维高新 | 化工 | 产能过剩周期型 | 1.02x | 13.1% | 28.3% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/600063) · [研报](https://cycle.roam-star.com/report/600063) |
+| 002182 | 宝武镁业 | 小金属 | 产能过剩周期型 | 2.12x | 16.6% | 8.1% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/002182) · [研报](https://cycle.roam-star.com/report/002182) |
+| 000893 | 亚钾国际 | 农化 | 资源约束周期型 | 1.65x | 17.8% | 39.5% | 氯化钾(42.0%) | — | 黄灯（一般关注）(高危0/关注6) | [刻度](https://cycle.roam-star.com/stock/000893) · [研报](https://cycle.roam-star.com/report/000893) |
+| 000923 | 河钢资源 | 贵金属/黑色/铜 | 资源约束周期型 | 0.92x | 19.8% | 13.2% | 铁矿石(0.1%) | — | 黄灯（一般关注）(高危0/关注5) | [刻度](https://cycle.roam-star.com/stock/000923) · [研报](https://cycle.roam-star.com/report/000923) |
+| 600876 | 凯盛新能 | 新能源材料 | 产能过剩周期型 | 1.73x | 26.1% | 0.2% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注8) | [刻度](https://cycle.roam-star.com/stock/600876) · [研报](https://cycle.roam-star.com/report/600876) |
+| 688779 | 五矿新能 | 新能源材料 | 产能过剩周期型 | 1.69x | 33.1% | 33.7% | 碳酸锂(38.6%) | — | 橙灯（重点关注）(高危0/关注8) | [刻度](https://cycle.roam-star.com/stock/688779) · [研报](https://cycle.roam-star.com/report/688779) |
+| 000831 | 中国稀土 | 稀土 | 资源约束周期型 | 8.74x | 34.8% | 73.5% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/000831) · [研报](https://cycle.roam-star.com/report/000831) |
+| 002226 | 江南化工 | 民爆 | 牌照事件驱动型 | 1.47x | 35.9% | 65.3% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/002226) · [研报](https://cycle.roam-star.com/report/002226) |
+| 002683 | 广东宏大 | 民爆 | 牌照事件驱动型 | 3.11x | 36.7% | 60.9% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/002683) · [研报](https://cycle.roam-star.com/report/002683) |
+| 601069 | 西部黄金 | 贵金属/黑色/铜 | 资源约束周期型 | 3.31x | 37.3% | 80.8% | 沪金(76.3%) | — | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/601069) · [研报](https://cycle.roam-star.com/report/601069) |
+| 002258 | 利尔化学 | 农化 | 产能过剩周期型 | 1.32x | 45.8% | 55.6% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注3) | [刻度](https://cycle.roam-star.com/stock/002258) · [研报](https://cycle.roam-star.com/report/002258) |
+| 600392 | 盛和资源 | 稀土 | 资源约束周期型 | 2.43x | 45.9% | 69.1% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注5) | [刻度](https://cycle.roam-star.com/stock/600392) · [研报](https://cycle.roam-star.com/report/600392) |
+| 688778 | 厦钨新能 | 新能源材料 | 产能过剩周期型 | 2.50x | 48.4% | 63.0% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注3) | [刻度](https://cycle.roam-star.com/stock/688778) · [研报](https://cycle.roam-star.com/report/688778) |
+| 600111 | 北方稀土 | 稀土 | 资源约束周期型 | 4.74x | 51.2% | 70.2% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注3) | [刻度](https://cycle.roam-star.com/stock/600111) · [研报](https://cycle.roam-star.com/report/600111) |
+| 600714 | 金瑞矿业 | 小金属 | 资源约束周期型 | 4.40x | 56.9% | 64.8% | 现货/合同 | — | 红灯（高危）(高危1/关注5) | [刻度](https://cycle.roam-star.com/stock/600714) · [研报](https://cycle.roam-star.com/report/600714) |
+| 000960 | 锡业股份 | 小金属 | 资源约束周期型 | 1.54x | 57.7% | 79.7% | 沪锡(82.8%) | 143,647 | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/000960) · [研报](https://cycle.roam-star.com/report/000960) |
+| 601118 | 海南橡胶 | 农垦 | 资源约束周期型 | 2.46x | 60.1% | 56.7% | 橡胶(100.0%) | — | 橙灯（重点关注）(高危0/关注8) | [刻度](https://cycle.roam-star.com/stock/601118) · [研报](https://cycle.roam-star.com/report/601118) |
+| 600096 | 云天化 | 农化 | 资源约束周期型 | 1.99x | 62.4% | 78.3% | 磷酸一铵/磷肥(92.0%) | — | 黄灯（一般关注）(高危0/关注3) | [刻度](https://cycle.roam-star.com/stock/600096) · [研报](https://cycle.roam-star.com/report/600096) |
+| 600301 | 华锡有色 | 小金属 | 资源约束周期型 | 5.30x | 64.4% | 91.2% | 沪锡(82.8%) | 141,521 | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600301) · [研报](https://cycle.roam-star.com/report/600301) |
+| 002155 | 湖南黄金 | 贵金属/黑色/铜 | 资源约束周期型 | 3.13x | 65.4% | 76.8% | 沪金(76.3%) | 202 | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/002155) · [研报](https://cycle.roam-star.com/report/002155) |
+| 605006 | 山东玻纤 | 新能源材料 | 产能过剩周期型 | 2.12x | 68.6% | 84.2% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/605006) · [研报](https://cycle.roam-star.com/report/605006) |
+| 301526 | 国际复材 | 新能源材料 | 产能过剩周期型 | 6.20x | 71.0% | 72.5% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/301526) · [研报](https://cycle.roam-star.com/report/301526) |
+| 600737 | 中粮糖业 | 农垦 | 产能过剩周期型 | 2.21x | 73.1% | 79.4% | 白糖(2.8%) | 4,960 | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/600737) · [研报](https://cycle.roam-star.com/report/600737) |
+| 000962 | 东方钽业 | 小金属 | 产能过剩周期型 | 4.18x | 74.7% | 80.6% | 现货/合同 | — | 橙灯（重点关注）(高危0/关注8) | [刻度](https://cycle.roam-star.com/stock/000962) · [研报](https://cycle.roam-star.com/report/000962) |
+| 600497 | 驰宏锌锗 | 小金属 | 资源约束周期型 | 1.89x | 74.8% | 83.8% | 沪锌(63.5%) | — | 绿灯（正常）(高危0/关注1) | [刻度](https://cycle.roam-star.com/stock/600497) · [研报](https://cycle.roam-star.com/report/600497) |
+| 002100 | 天康生物 | 农牧 | 产能过剩周期型 | 1.65x | 75.0% | 55.2% | 生猪(0.2%) | — | 橙灯（重点关注）(高危0/关注7) | [刻度](https://cycle.roam-star.com/stock/002100) · [研报](https://cycle.roam-star.com/report/002100) |
+| 000657 | 中钨高新 | 小金属 | 资源约束周期型 | 6.30x | 80.0% | 81.2% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/000657) · [研报](https://cycle.roam-star.com/report/000657) |
+| 601958 | 金钼股份 | 小金属 | 资源约束周期型 | 2.94x | 82.1% | 87.0% | 现货/合同 | — | 绿灯（正常）(高危0/关注1) | [刻度](https://cycle.roam-star.com/stock/601958) · [研报](https://cycle.roam-star.com/report/601958) |
+| 002037 | 保利联合 | 民爆 | 牌照事件驱动型 | 3.63x | 90.9% | 11.4% | 现货/合同 | — | 红灯（高危）(高危1/关注7) | [刻度](https://cycle.roam-star.com/stock/002037) · [研报](https://cycle.roam-star.com/report/002037) |
+| 002827 | 高争民爆 | 民爆 | 牌照事件驱动型 | 14.60x | 94.6% | 92.2% | 现货/合同 | — | 黄灯（一般关注）(高危0/关注4) | [刻度](https://cycle.roam-star.com/stock/002827) · [研报](https://cycle.roam-star.com/report/002827) |
 
 ## 合规与免责声明
 
